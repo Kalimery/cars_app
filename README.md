@@ -8,10 +8,13 @@ A mobile application developed using **Flutter and Dart** for car rental and sal
 - Dart
 - Material Design
 
+
 ## Application Screenshot
 
 <p align="center">
-  <img src="screenshots/home.png" width="300" alt="Mundia Cars">
+  <img src="android/app/src/Meriem%20FENNASSI%20OUAALANI%20.png"
+       alt="Mundia Cars Application"
+       width="300">
 </p>
 
 ## Run the Application
