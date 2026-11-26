@@ -1,17 +1,24 @@
-# mundia_cars
 
-A new Flutter project.
+# Mundia Cars
 
-## Getting Started
+A mobile application developed with **Flutter and Dart** for presenting car rental and sales services.
 
-This project is a starting point for a Flutter application.
+## Technologies
+- Flutter
+- Dart
+- Material Design
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshot
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+![Mundia Cars Home Screen](screenshots/home.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run the project
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Developer
+**Meriem Fennassi Ouaalani**  
+Université Mundiapolis
